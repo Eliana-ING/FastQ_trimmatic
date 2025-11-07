@@ -1,0 +1,1 @@
+sbatch trimmomatic_pe.sh read_1.fastq.gz read_2.fastq.gz isolate_name
